@@ -2,11 +2,11 @@ import { FaLightbulb, FaPaintBrush, FaCode, FaReact, FaServer, FaPython, FaFire,
 import { SiVercel } from "react-icons/si"; 
 
 import profileImg from './profileimage.png';
-import projectImg1 from './Screenshot(34).png';
-import projectImg2 from './project2.avif';
-import projectImg3 from './Screenshot(35).png';
-import projectImg4 from './Screenshot(36).png';
-import projectImg5 from './Screenshot(37).png';
+import projectImg1 from './aiorchestration.png';
+import projectImg2 from './eval.png';
+import projectImg3 from './rag.png';
+import projectImg4 from './mlops.png';
+import projectImg5 from './dashboard.png';
 import projectImg6 from './Screenshot(38).png';
 import { FaLandMineOn, FaPlugCircleBolt } from 'react-icons/fa6';
 
