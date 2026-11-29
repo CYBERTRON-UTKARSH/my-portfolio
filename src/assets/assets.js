@@ -3,7 +3,7 @@ import { SiVercel } from "react-icons/si";
 
 import profileImg from './profileimage.png';
 import projectImg1 from './code.png';
-import projectImg2 from './analyst.png';
+import projectImg2 from './analysts.png';
 import projectImg3 from './rag.png';
 import projectImg4 from './IMG.png';
 import projectImg5 from './dashboard.png';
