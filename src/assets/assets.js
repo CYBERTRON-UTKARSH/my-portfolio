@@ -2,12 +2,12 @@ import { FaLightbulb, FaPaintBrush, FaCode, FaReact, FaServer, FaPython, FaFire,
 import { SiVercel } from "react-icons/si"; 
 
 import profileImg from './profileimage.png';
-import projectImg1 from './aiorchestration.png';
-import projectImg2 from './eval.png';
+import projectImg1 from './code.png';
+import projectImg2 from './analyst.png';
 import projectImg3 from './rag.png';
-import projectImg4 from './mlops.png';
+import projectImg4 from './IMG.png';
 import projectImg5 from './dashboard.png';
-import projectImg6 from './Screenshot(38).png';
+import projectImg6 from './MCP.png';
 import { FaLandMineOn, FaPlugCircleBolt } from 'react-icons/fa6';
 
 
@@ -142,8 +142,8 @@ export const skills = [
 export const projects = [
   {
     id: 1,
-    title: "AI ORCHESTRATION",
-    description: "A complete AI orchestration platform that allows users to build, deploy, and manage AI models and workflows.",
+    title: "AI CODE REVIEWER",
+    description: "RAG-powered multi-language code reviewer.",
     image: projectImg1,
     tech:  [
     "FastAPI",
@@ -156,17 +156,17 @@ export const projects = [
     "Groq LPU API"
 ],
     icons: [FaCode, FaPython, FaDatabase, FaCloud],
-    code: "https://github.com/CYBERTRON-UTKARSH/async-llm-router",
+    visit: "https://codereviewer-pi.vercel.app",
     // code: "https://pokemon-card-app-alpha.vercel.app/",
   },
   {
     id: 2,
-    title: "LLM-EVALS",
-    description: "A complete LLM evaluation platform that allows users to evaluate the performance of large language models (LLMs) on various tasks and datasets.",
+    title: "AI DATA ANALYST",
+    description: "Automated AI Product Revenue Analyst",
     image: projectImg2,
     tech:  [
     "Pytest",
-    "Pydantic",
+    "Pandas",
     "Groq API",
     "Qwen 3.8 27B",
     "OpenAI Python SDK",
@@ -176,7 +176,7 @@ export const projects = [
     "Python 3.10+",
 ],
     icons: [FaVuejs, FaFire, FaCloud, FaDatabase],
-    code: "https://github.com/CYBERTRON-UTKARSH/agent-eval-framework",
+    visit: "https://aidataanalyst-plum.vercel.app",
     // code: "https://github.com/anaskhan08274-alt/E-Commerce-Frontend",
   },
   {
@@ -202,8 +202,8 @@ export const projects = [
   },
   {
     id: 4,
-    title: "ML OPS PROJECT",
-    description: "A complete ML Ops project that allows users to deploy and manage machine learning models in production environments.",
+    title: "VISUAL RECOMMENDATION ENGINE",
+    description: "A full-stack multimodal e-commerce recommendation engine",
     image: projectImg4,
     tech:  [
     "Google Colab",
@@ -223,13 +223,13 @@ export const projects = [
     "GitHub",
 ],
     icons: [FaReact, FaCloud],
-    code: "https://github.com/CYBERTRON-UTKARSH/mlops-credit-risk",
+    visit: "https://recommendationengine.vercel.app",
     ///code: "https://github.com/anaskhan08274-alt/Portfolio",
   },
   {
     id: 5,
     title: "SENTIMENT ANALYSIS AND PREDICTION",
-    description: "",
+    description: "Sentiment analysis of restaurant reviews.",
     image: projectImg5,
     tech: [
     "Python",
@@ -250,12 +250,12 @@ export const projects = [
   },
   {
     id: 6,
-    title: "USA AUTO PARTS WEBSITE",
-    description: "A complete full stack lead generation website for the auto parts build in HTML CSS JAVASCRIPT PHP AND MYSQL WITH BOOTSTRAP.",
+    title: "LOCAL MCP",
+    description: "A local MCP used to find file locations.",
     image: projectImg6,
-    tech: ["HTML", "CSS", "JavaScript", "PHP", "MYSQL", "BootStrap"],
+    tech: ["HTML", "CSS", "MCP", "PHP", "PYTHON", "BootStrap"],
     icons: [FaRobot, FaReact, FaCloud],
-    code: "https://usaauto-parts.com/",
+    code: "https://github.com/CYBERTRON-UTKARSH/fileseek-mcp",
     ///code: "https://github.com/anaskhan08274-alt/Random-img-genrate",
   },
 ];
