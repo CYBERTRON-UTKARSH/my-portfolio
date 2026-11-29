@@ -126,7 +126,7 @@ const Contact = () => {
               <FaMapMarkerAlt className="text-purple text-2xl mr-4" />
               <div>
                 <h3 className="text-lg font-semibold">Location</h3>
-                <p className="text-gray-400">japan,tokyo</p>
+                <p className="text-gray-400">INDIA,Lucknow</p>
               </div>
             </div>
 
@@ -149,8 +149,8 @@ const Contact = () => {
             <div>
               <h3 className="font-semibold">Follow Me</h3>
               <div className="flex space-x-4 mt-4">
-                <a href="#" className="icon-btn"><FaGithub /></a>
-                <a href="#" className="icon-btn text-blue"><FaLinkedin /></a>
+                <a href="https://github.com/CYBERTRON-UTKARSH" className="icon-btn"><FaGithub /></a>
+                <a href="https://www.linkedin.com/in/utkarsh-mishra-0019b4404" className="icon-btn text-blue"><FaLinkedin /></a>
                 <a href="#" className="icon-btn text-blue-400"><FaTwitter /></a>
                 <a href="#" className="icon-btn text-pink"><FaInstagram /></a>
               </div>
