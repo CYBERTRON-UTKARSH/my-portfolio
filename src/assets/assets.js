@@ -156,8 +156,8 @@ export const projects = [
     "Groq LPU API"
 ],
     icons: [FaCode, FaPython, FaDatabase, FaCloud],
-    visit: "https://codereviewer-pi.vercel.app",
-    // code: "https://pokemon-card-app-alpha.vercel.app/",
+    code: "https://codereviewer-pi.vercel.app",
+    ///code: "https://pokemon-card-app-alpha.vercel.app/",
   },
   {
     id: 2,
@@ -176,8 +176,8 @@ export const projects = [
     "Python 3.10+",
 ],
     icons: [FaVuejs, FaFire, FaCloud, FaDatabase],
-    visit: "https://aidataanalyst-plum.vercel.app",
-    // code: "https://github.com/anaskhan08274-alt/E-Commerce-Frontend",
+    code: "https://aidataanalyst-plum.vercel.app",
+    ///code: "https://github.com/anaskhan08274-alt/E-Commerce-Frontend",
   },
   {
     id: 3,
@@ -198,7 +198,7 @@ export const projects = [
 ],
     icons: [FaReact, FaDatabase],
     code: "https://github.com/CYBERTRON-UTKARSH/advanced-rag-eval-pipeline",
-    // code: "https://github.com/anaskhan08274-alt/response",
+    ///code: "https://github.com/anaskhan08274-alt/response",
   },
   {
     id: 4,
@@ -223,7 +223,7 @@ export const projects = [
     "GitHub",
 ],
     icons: [FaReact, FaCloud],
-    visit: "https://recommendationengine.vercel.app",
+    code: "https://recommendationengine.vercel.app",
     ///code: "https://github.com/anaskhan08274-alt/Portfolio",
   },
   {
